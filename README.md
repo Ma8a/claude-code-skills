@@ -27,7 +27,7 @@ Pięć pluginów Claude Code w jednym marketplace:
 ### Instalacja
 
 ```
-/plugin marketplace add rmaszkiewski/claude-code-skills
+/plugin marketplace add Ma8a/claude-code-skills
 /plugin install fable-code@claude-code-skills
 /plugin install fable-plugin@claude-code-skills
 /plugin install precision-research@claude-code-skills
@@ -60,7 +60,7 @@ Five Claude Code plugins in one marketplace:
 ### Install
 
 ```
-/plugin marketplace add rmaszkiewski/claude-code-skills
+/plugin marketplace add Ma8a/claude-code-skills
 /plugin install fable-code@claude-code-skills
 ```
 
