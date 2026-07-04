@@ -1,0 +1,19 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+.*.swp
+.idea/
+.vscode/
+
+# FUSE / sync artifacts (seen in the source plugin dirs)
+.fuse_hidden*
+
+# Node (in case a plugin ever adds tooling)
+node_modules/
+npm-debug.log*
+
+# Local scratch
+*.log
+*.tmp

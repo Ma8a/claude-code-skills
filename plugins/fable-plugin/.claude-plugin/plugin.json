@@ -1,0 +1,17 @@
+{
+  "name": "fable-plugin",
+  "version": "0.5.0",
+  "description": "Teaches Claude models (e.g. Opus 4.8) to work like Claude Fable 5: understand the real goal, infer instead of waiting for instructions, plan, verify facts, test results, finish tasks, and think one step ahead. / Uczy modele Claude pracowac jak Claude Fable 5: rozumiec prawdziwy cel, domyslac sie zamiast czekac na instrukcje, planowac, weryfikowac fakty, testowac wyniki, konczyc zadania i myslec krok naprzod.",
+  "author": {
+    "name": "Robert",
+    "email": "rmaszkiewski@gmail.com"
+  },
+  "keywords": [
+    "doctrine",
+    "quality",
+    "verification",
+    "proactivity",
+    "problem-solving",
+    "fable"
+  ]
+}

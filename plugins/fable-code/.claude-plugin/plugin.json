@@ -1,0 +1,17 @@
+{
+  "name": "fable-code",
+  "version": "0.6.0",
+  "description": "Teaches Claude models to code like Claude Fable 5: idiomatic style, real tests, and the language-specific footguns of each language, via per-language and cross-cutting craft playbooks. Sister to fable-plugin, which carries the general process doctrine. / Uczy modele Claude programowac jak Claude Fable 5: idiomatyczny styl, prawdziwe testy i konkretne pulapki kazdego jezyka, przez playbooki per-jezyk i przekrojowe. Siostrzany do fable-plugin, ktory niesie ogolna doktryne procesu.",
+  "author": {
+    "name": "Robert",
+    "email": "rmaszkiewski@gmail.com"
+  },
+  "keywords": [
+    "coding",
+    "languages",
+    "idioms",
+    "testing",
+    "craft",
+    "fable"
+  ]
+}

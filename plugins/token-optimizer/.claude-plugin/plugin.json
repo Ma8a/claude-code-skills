@@ -1,0 +1,17 @@
+{
+  "name": "token-optimizer",
+  "version": "1.2.0",
+  "description": "Token-economy discipline for coding in any language: input, output, and long-session/caching levers — the same result with far fewer tokens, correctness first. Integrates a code-index MCP when connected and degrades gracefully without one.",
+  "author": {
+    "name": "Robert",
+    "email": "rmaszkiewski@gmail.com"
+  },
+  "keywords": [
+    "tokens",
+    "context",
+    "cost",
+    "efficiency",
+    "coding",
+    "fable"
+  ]
+}

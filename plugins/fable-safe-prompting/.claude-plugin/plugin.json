@@ -1,0 +1,17 @@
+{
+  "name": "fable-safe-prompting",
+  "version": "1.2.0",
+  "description": "Rewrites a legitimate prompt so its intent is clear and unambiguous, reducing false-positive refusals from Claude Fable 5's safety classifiers. A sanitizer toward safety and honesty, never a bypass. Ships the /fable-safe command.",
+  "author": {
+    "name": "Robert",
+    "email": "rmaszkiewski@gmail.com"
+  },
+  "keywords": [
+    "prompting",
+    "safety",
+    "refusal",
+    "fallback",
+    "sanitizer",
+    "fable"
+  ]
+}

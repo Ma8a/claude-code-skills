@@ -1,0 +1,17 @@
+{
+  "name": "precision-research",
+  "version": "1.2.0",
+  "description": "Accuracy-first research discipline: trust (triangulation, source-dating, calibrated confidence, adversarial falsification) plus a recursive discovery engine (thread-chasing, convergence, intersection synthesis). The inline companion to a deep-research harness.",
+  "author": {
+    "name": "Robert",
+    "email": "rmaszkiewski@gmail.com"
+  },
+  "keywords": [
+    "research",
+    "fact-check",
+    "verification",
+    "citations",
+    "due-diligence",
+    "fable"
+  ]
+}

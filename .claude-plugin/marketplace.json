@@ -1,0 +1,58 @@
+{
+  "name": "claude-code-skills",
+  "owner": {
+    "name": "Robert",
+    "email": "rmaszkiewski@gmail.com"
+  },
+  "metadata": {
+    "description": "Robert's Claude Code plugins and skills — the fable-* family (work and code like Claude Fable 5) plus standalone research, token-economy, and safe-prompting skills.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "fable-code",
+      "source": "./plugins/fable-code",
+      "description": "Teaches any Claude model to code like Fable 5: idiomatic, tested, footgun-aware code across 30 languages plus 15 cross-cutting craft playbooks (architecture, testing, security, concurrency, API design, observability, time, runtime verification, environment, and more).",
+      "version": "0.6.0",
+      "author": { "name": "Robert" },
+      "keywords": ["coding", "languages", "idioms", "testing", "craft", "fable"],
+      "category": "coding"
+    },
+    {
+      "name": "fable-plugin",
+      "source": "./plugins/fable-plugin",
+      "description": "The fable-mind skill: the operating doctrine that makes a model plan, verify, test, finish, and anticipate like Fable 5, with 14 task-domain playbooks (coding, research, writing, data, judgment, agentic, files, databases, integrations, planning, troubleshooting, communication, proactivity, verification). Composes with fable-code.",
+      "version": "0.5.0",
+      "author": { "name": "Robert" },
+      "keywords": ["doctrine", "quality", "verification", "proactivity", "problem-solving", "fable"],
+      "category": "workflow"
+    },
+    {
+      "name": "precision-research",
+      "source": "./plugins/precision-research",
+      "description": "Accuracy-first research discipline: triangulation, source-dating, calibrated confidence, and adversarial falsification, plus a recursive discovery engine (thread-chasing, convergence, intersection synthesis). Inline companion to a deep-research harness.",
+      "version": "1.2.0",
+      "author": { "name": "Robert" },
+      "keywords": ["research", "fact-check", "verification", "citations", "due-diligence", "fable"],
+      "category": "research"
+    },
+    {
+      "name": "token-optimizer",
+      "source": "./plugins/token-optimizer",
+      "description": "Token-economy discipline for coding in any language: input, output, and long-session/caching levers — the same result with far fewer tokens, correctness first.",
+      "version": "1.2.0",
+      "author": { "name": "Robert" },
+      "keywords": ["tokens", "context", "cost", "efficiency", "coding", "fable"],
+      "category": "workflow"
+    },
+    {
+      "name": "fable-safe-prompting",
+      "source": "./plugins/fable-safe-prompting",
+      "description": "Rewrites a legitimate prompt so its intent is clear and unambiguous, reducing false-positive refusals from Fable 5's safety classifiers. A sanitizer toward safety, never a bypass. Ships the /fable-safe command.",
+      "version": "1.2.0",
+      "author": { "name": "Robert" },
+      "keywords": ["prompting", "safety", "refusal", "fallback", "sanitizer", "fable"],
+      "category": "workflow"
+    }
+  ]
+}
