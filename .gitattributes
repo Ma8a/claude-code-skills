@@ -1,0 +1,9 @@
+# Normalize line endings to LF everywhere (skills/plugins are LF by design)
+* text=auto eol=lf
+
+# Treat common binaries as binary (future-proofing)
+*.png binary
+*.jpg binary
+*.gif binary
+*.pdf binary
+*.zip binary
