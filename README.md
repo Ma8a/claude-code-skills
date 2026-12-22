@@ -18,7 +18,7 @@ Pięć pluginów Claude Code w jednym marketplace:
 | **fable-plugin** (`fable-mind`) | 0.5.0 | Doktryna pracy: zrozum → zaplanuj → działaj → zweryfikuj → rozszerz; 14 playbooków domenowych (kod, research, pisanie, dane, osąd, agentic, pliki, bazy, integracje, planowanie, troubleshooting, komunikacja, proaktywność, weryfikacja). Składa się z fable-code. |
 | **precision-research** | 1.2.0 | Rygor badawczy: triangulacja, datowanie źródeł, kalibrowana pewność, falsyfikacja — plus silnik odkrywania (ciągnięcie wątków, konwergencja, synteza przecięć). Inline'owy towarzysz harnessu deep-research. |
 | **token-optimizer** | 1.2.0 | Ekonomia tokenów przy kodowaniu w dowolnym języku: dźwignie wejścia, wyjścia i długiej sesji/cache — ten sam efekt, dużo mniej tokenów, poprawność ponad wszystko. |
-| **fable-safe-prompting** | 1.2.0 | Przepisuje legalny prompt tak, by jego intencja była jednoznaczna i rzadziej trafiał na fałszywą odmowę klasyfikatorów Fable 5. Sanityzator ku bezpieczeństwu, nie obejście. Dostarcza komendę `/fable-safe`. |
+| **fable-safe-prompting** | 1.3.0 | Przepisuje legalny prompt tak, by jego intencja była jednoznaczna i rzadziej trafiał na fałszywą odmowę klasyfikatorów w modelach Fable, Opus i Sonnet. Sanityzator ku bezpieczeństwu, nie obejście. Dostarcza komendę `/fable-safe`. |
 
 ### Kompozycja
 
@@ -51,7 +51,7 @@ Five Claude Code plugins in one marketplace:
 | **fable-plugin** (`fable-mind`) | 0.5.0 | Working doctrine: understand → plan → act → verify → extend; 14 task-domain playbooks (coding, research, writing, data, judgment, agentic, files, databases, integrations, planning, troubleshooting, communication, proactivity, verification). Composes with fable-code. |
 | **precision-research** | 1.2.0 | Research rigor: triangulation, source-dating, calibrated confidence, adversarial falsification — plus a discovery engine (thread-chasing, convergence, intersection synthesis). Inline companion to a deep-research harness. |
 | **token-optimizer** | 1.2.0 | Token economy for coding in any language: input, output, and long-session/caching levers — same result, far fewer tokens, correctness first. |
-| **fable-safe-prompting** | 1.2.0 | Rewrites a legitimate prompt so its intent is unambiguous and less likely to draw a false-positive refusal from Fable 5's classifiers. A sanitizer toward safety, not a bypass. Ships the `/fable-safe` command. |
+| **fable-safe-prompting** | 1.3.0 | Rewrites a legitimate prompt so its intent is unambiguous and less likely to draw a false-positive refusal from the classifiers in Fable, Opus, and Sonnet models. A sanitizer toward safety, not a bypass. Ships the `/fable-safe` command. |
 
 ### Composition
 
