@@ -48,8 +48,8 @@
     {
       "name": "fable-safe-prompting",
       "source": "./plugins/fable-safe-prompting",
-      "description": "Rewrites a legitimate prompt so its intent is clear and unambiguous, reducing false-positive refusals from Fable 5's safety classifiers. A sanitizer toward safety, never a bypass. Ships the /fable-safe command.",
-      "version": "1.2.0",
+      "description": "Rewrites a legitimate prompt so its intent is clear and unambiguous, reducing false-positive refusals from the safety classifiers in Fable, Opus, and Sonnet models. A sanitizer toward safety, never a bypass. Ships the /fable-safe command.",
+      "version": "1.3.0",
       "author": { "name": "Robert" },
       "keywords": ["prompting", "safety", "refusal", "fallback", "sanitizer", "fable"],
       "category": "workflow"
